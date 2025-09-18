@@ -1,0 +1,398 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box; 
+}
+.main {
+    width: 100%;
+    background-color: #4CC5C5;
+    background-position: center;
+    background-size: cover;
+    padding: 100px; 
+}
+
+
+.navbar {
+    width: 100%;
+    height: 75px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #07957D;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.icon {
+    width: 500px;
+    float: left;
+    height: 70px;
+
+}
+
+.logo {
+    height: 200px;
+    width: 75px;
+    padding-left: 100px;
+    float: left;
+    padding-top: 0px;
+}
+
+.menu {
+    margin: auto;
+    width: 400px;
+    float: left;
+    height: 70px;
+}
+
+ul {
+    float: left;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+}
+
+ul li {
+    list-style: none;
+    margin-left: 62px;
+    margin-top: 27px;
+    font-size: 14px;
+}
+
+ul li a {
+    text-decoration: none;
+    color: #020202;
+    font-family: Arial;
+    font-weight: bold;
+    transition: 0.4s ease-in-out;
+}
+
+ul li a:hover {
+    color: #1b0ddf;
+}
+
+.button {
+    background: yellow;
+    margin-left: 200px;
+    margin-right: 0px;
+    font-family: 'Times New Roman';
+    width: 200px;
+    height: 40px;
+    margin-top: 13px;
+    border-right: none;
+    font-size: 16px;
+    float: left;
+    padding: 10px;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+.search {
+    width: 330px;
+    float: left;
+    margin-left: 25px;
+}
+
+
+
+.btn {
+    width: 100px;
+    height: 40px;
+    background: #1b0ddf;
+    border: 2px solid #1b0ddf;
+    margin-top: 13px;
+    color: #ffffff;
+    font-size: 15px;
+    border-bottom-right-radius: 5px;
+    border-top-right-radius: 5px;
+
+}
+
+.btn:focus{
+    outline: none;
+}
+
+
+.srch:focus{
+    outline: none;
+}
+
+.content {
+    margin-top: 100px; 
+    text-align: center; 
+}
+
+
+.content ul {
+    margin: 200px;
+}
+
+
+
+.instruments-container h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.instruments {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.instruments ul {
+    list-style: none;
+    padding: 0;
+}
+
+.instruments li {
+    background-color: #fff;
+    padding: 20px;
+    width: 200px;
+    text-align: center;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.instruments li img {
+    width: 100%;
+    height: auto;
+    max-width: 150px;
+    margin-bottom: 10px;
+}
+
+button {
+    background-color: #4CAF50;
+    color: black;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+
+.image-container {
+    display: flex;
+    justify-content: center; 
+    gap: 0px; 
+}
+
+.image-container img {
+    width: 48%; 
+    height: auto;
+}
+
+.New, .Best, .Discount, .popular {
+    width: 100%;
+    text-align: center;
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.New ul, .Best ul, .Discount ul, .popular ul {
+    margin: 20px 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.New ul li, .Best ul li, .Discount ul li, .popular ul li {
+    list-style: none;
+    width: 250px; 
+    border: 1px solid #ddd;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    text-align: left;
+    display: flex; 
+    flex-direction: column; 
+}
+
+.New ul li img, .Best ul li img, .Discount ul li img, .popular ul li img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.New ul li h3, .Best ul li h3, .Discount ul li h3, .popular ul li h3 {
+    margin-bottom: 5px;
+}
+
+.New ul li p, .Best ul li p, .Discount ul li p, .popular ul li p {
+    font-size: 14px;
+    margin-bottom: 10px;
+    word-wrap: break-word;
+    flex-grow: 1; 
+}
+
+.New ul li button, .Best ul li button, .Discount ul li button, .popular ul li button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 14px;
+    margin-top: auto; 
+}
+
+.New ul li button:hover, .Best ul li button:hover, .Discount ul li button:hover, .popular ul li button:hover {
+    background-color: #45a049;
+}
+
+.view_all {
+    background-color: #07957D;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 20px;
+    font-size: 16px;
+}
+
+.view_all:hover {
+    background-color: #056b58;
+}
+
+footer {
+    background-color: #07957D;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    max-width: 1200px;
+    margin: auto;
+    flex-wrap: wrap;
+}
+
+.footer-section {
+    width: 30%;
+    padding: 10px;
+    text-align: left;
+}
+
+.footer-section h2 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.footer-section p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.footer-section a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-section a:hover {
+    text-decoration: underline;
+}
+
+hr {
+    margin: 20px auto;
+    width: 90%;
+    border: 1px solid white;
+}
+
+
+.social-media {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.social-media img {
+    width: 30px; 
+    margin: 0 10px;
+    transition: transform 0.3s ease;
+}
+
+.social-media img:hover {
+    transform: scale(1.1);
+}
+
+
+
+
+
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        height: auto;
+        padding: 10px;
+    }
+
+    .icon {
+        margin: 0 auto;
+        margin-bottom: 10px;
+    }
+
+    .menu ul {
+        flex-direction: column;
+    }
+
+    .menu ul li {
+        margin: 10px 0;
+    }
+
+    .log_in, .search {
+        margin: 10px 0;
+        width: 100%;
+    }
+
+    .srch, .btn, .button {
+        width: 100%;
+        margin: 5px 0;
+    }
+
+    .content ul li {
+        width: 45%;
+    }
+
+    .New ul li, .Best ul li, .Discount ul li, .popular ul li {
+        width: 45%;
+    }
+}
+
+@media (max-width: 480px) {
+    .content ul li {
+        width: 90%;
+    }
+
+    .New ul li, .Best ul li, .Discount ul li, .popular ul li {
+        width: 90%;
+    }
+}
+
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-section {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+}

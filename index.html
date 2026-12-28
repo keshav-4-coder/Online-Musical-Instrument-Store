@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sound Garage | Play it before you buy it</title>
+  <meta name="description" content="A music shop where every picture is an instrument you can play. Madal, harmonium, sarangi, bansuri and more.">
+  <meta name="theme-color" content="#1a1333">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#instruments">Skip to the instruments</a>
+  <header>
+    <a class="brand" href="./">Sound Garage</a>
+    <button class="open-cart" type="button">Cart <b id="count">0</b></button>
+  </header>
+  <main>
+    <h1>Play it before you buy it</h1>
+    <p class="lead">Every picture here is an instrument you can play. Turn your sound on and touch one.</p>
+    <ul id="instruments"><li class="empty">This shop needs JavaScript to play its instruments.</li></ul>
+  </main>
+  <footer>
+    <p>Sound Garage, Maitidevi Chowk, Kathmandu. Open 8:00 to 21:00.</p>
+    <p>A student project by Keshav Thapa. Nothing is really for sale.</p>
+  </footer>
+
+  <dialog id="cart" aria-labelledby="cart-title">
+    <form method="dialog"><h2 id="cart-title">Your cart</h2><button aria-label="Close the cart">Close</button></form>
+    <div id="cart-body"></div>
+  </dialog>
+  <p id="said" role="status"></p>
+</body>
+</html>
